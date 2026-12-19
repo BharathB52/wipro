@@ -1,4 +1,4 @@
-# Wipro Hybrid Test Automation Framework
+# Wipro Hybrid Test Automation Framework – E-Commerce End-to-End Automation
 
 Java 17, Maven, Selenium, Cucumber, TestNG, REST Assured, Appium, ExtentReports and Logback share one configuration and reporting setup.
 
